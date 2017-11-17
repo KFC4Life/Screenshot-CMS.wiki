@@ -24,5 +24,5 @@ Ok, lets continue to the installation now.
 
 3. After that you're ready to install the application, run `php artisan install`. Now you're getting a few questions and you have to answer them.
 
-4. You're almost ready, we only have to configure ShareX on your computer. Try to import this config.
+4. You're almost ready, we only have to configure ShareX on your computer. Try to import the ShareX config thats located on [this](https://github.com/siemen6/Screenshot-CMS/wiki/configs) page.
 
