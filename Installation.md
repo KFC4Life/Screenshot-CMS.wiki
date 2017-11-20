@@ -16,13 +16,19 @@ Ok, lets continue to the installation now.
 
 ***
 
-1. Place the files into the right directory and configure your webserver. If you're using Apache2 or NGINX, please use this config.
+1. Clone the repo in a directory and configure your webserver.
 
-2. After that we have to run a few commands, they are as follows:
-`cp .env.example .env`
-`php artisan key:generate`
+2. Run `composer install`
 
-3. After that you're ready to install the application, run `php artisan install`. Now you're getting a few questions and you have to answer them.
+3. Copy the .env.example file to .env with `cp .env.example .env`
 
-4. You're almost ready, we only have to configure ShareX on your computer. Try to import the ShareX config thats located on [this](https://github.com/siemen6/Screenshot-CMS/wiki/configs) page.
+4. Run php artisan key:generate
+
+5. Edit .env, configure the database variables and set the application URL variable.
+
+6. After that run `php artisan migrate`.
+
+7. Now run `php artisan setup:run`.
+
+8. You're almost finished, you only have to configure ShareX, you can find the settings in the screenshot below.
 
