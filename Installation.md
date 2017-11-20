@@ -26,9 +26,9 @@ Ok, lets continue to the installation now.
 
 5. Edit .env, configure the database variables and set the application URL variable.
 
-6. After that run `php artisan migrate`.
+6. After that run `php artisan migrate`
 
-7. Now run `php artisan setup:run`.
+7. Now run `php artisan setup:run`
 
 8. You're almost finished, you only have to configure ShareX, you can find the settings in the screenshot below.
 
