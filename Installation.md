@@ -6,7 +6,7 @@ There are a few recommendations and requirements to use Screenshot CMS, you can 
 - SSH Access
 - Apache2/NGINX Webserver
 - A MySQL database
-- Some space to store the screenshots
+- Some disk space to store the screenshots
 - Composer
 - PHP 7.1
 
