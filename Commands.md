@@ -1,5 +1,9 @@
 A overview of the commands.
 
+
+***
+
+
 * `php artisan setup:run`
 
 This command will finish the installation.
