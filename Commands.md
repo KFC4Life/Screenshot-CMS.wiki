@@ -1,0 +1,10 @@
+A overview of the commands.
+
+* `php artisan setup:run`
+
+This command will finish the installation.
+
+* `php artisan setup:reset`
+
+This command will truncate the settings and users table.
+
