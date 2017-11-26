@@ -1,5 +1,6 @@
 1. Installation
 2. Configs
+4. Commands
 3. Troubleshooting & FAQ
 
 ***
