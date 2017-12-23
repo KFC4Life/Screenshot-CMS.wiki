@@ -30,5 +30,21 @@ Ok, lets continue to the installation now.
 
 7. Now run `php artisan setup:run`
 
-8. You're almost finished, you only have to configure ShareX, you can find the settings in the screenshot below.
+8. You're almost finished, you only have to configure ShareX, you can import the config here below:
+
+```
+{
+  "Name": "Screenshot CMS",
+  "DestinationType": "ImageUploader",
+  "RequestType": "POST",
+  "RequestURL": "http://i.example.com/screenshots/upload",
+  "FileFormName": "file",
+  "Arguments": {
+    "key": "your-key",
+    "file": "%guid"
+  },
+  "ResponseType": "Text",
+  "URL": "$json:screenshot.url$"
+}
+```
 
