@@ -36,7 +36,7 @@ Ok, lets continue to the installation now.
 {
   "Name": "Screenshot CMS",
   "DestinationType": "ImageUploader",
-  "RequestURL": "https://i.siemen.me/screenshots/upload",
+  "RequestURL": "https://i.example.com/screenshots/upload",
   "FileFormName": "file",
   "Arguments": {
     "key": "88A4FVQG5UqzGwJyptEb",
