@@ -40,3 +40,18 @@ Soon
 ```
 Soon
 ```
+
+# ShareX
+```
+{
+  "Name": "Screenshot CMS",
+  "DestinationType": "ImageUploader",
+  "RequestURL": "https://i.example.com/screenshots/upload",
+  "FileFormName": "file",
+  "Arguments": {
+    "key": "88A4FVQG5UqzGwJyptEb",
+    "file": "%guid"
+  },
+  "URL": "$json:screenshot.url$"
+}
+```
