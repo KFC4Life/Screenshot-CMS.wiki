@@ -20,27 +20,36 @@ Ok, lets continue to the installation now.
 
 2. Run `composer install --optimize-autoloader`
 
-3. Copy and rename the .env.example file to .env with `cp .env.example .env`
+3. Now we have to set the right permissions. Run the following commands:
+```
+sudo chown -R :www-data /var/www/Screenshot-CMs
+sudo chmod -R 775 /var/www/Screenshot-CMS/storage
+sudo chmod -R 775 /var/www/Screenshot-CMS/bootstrap/cache
+```
 
-4. Run php artisan key:generate
+4. Once you've do that copy and rename the .env.example file to .env with `cp .env.example .env`
 
-5. Edit .env, configure the database variables and set the application URL variable.
+5. Run php artisan key:generate
 
-6. If you want to optimize your application please run the following commands:
+6. Edit .env, configure the database variables and set the application URL variable.
+
+7. If you want to optimize your application please run the following commands:
 ```
 php artisan config:cache
 php artisan route:cache
 ```
 Note: It's not necessary to run these commands, if you don't care about optimization skip this skep.
 
-7. After that run `php artisan migrate`
+8. Now we have to create a symlink from the storage folder to the public folder. Just run `php artisan storage:link`
 
-8. Now run `php artisan setup:run`
+9. After that run `php artisan migrate`
 
-9. Please login, the login page is located at the environment url/login.
+10. Now run `php artisan setup:run`
 
-10. Navigate to the settings page and copy the key.
+11. Please login, the login page is located at the environment url/login.
 
-9. You're almost finished now, you only have to configure ShareX. I've created an importable config file on the configs page. Import that one and edit the key variable to the you've copied in the last step. Once you do that you're ready to make screenshots.
+12. Navigate to the settings page and copy the key.
+
+13. You're almost finished now, you only have to configure ShareX. I've created an importable config file on the configs page. Import that one and edit the key variable to the you've copied in the last step. Once you do that you're ready to make screenshots.
 
 Happy screenshotting.
