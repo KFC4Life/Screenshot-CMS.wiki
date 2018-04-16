@@ -37,4 +37,10 @@ Note: It's not necessary to run these commands, if you don't care about optimiza
 
 8. Now run `php artisan setup:run`
 
-9. You're almost finished, you only have to configure ShareX. I've created an importable config file on the configs page. Import that one and edit the private key. Once you do that you're ready and able to make screenshots.
+9. Please login, the login page is located at the environment url/login.
+
+10. Navigate to the settings page and copy the key.
+
+9. You're almost finished now, you only have to configure ShareX. I've created an importable config file on the configs page. Import that one and edit the key variable to the you've copied in the last step. Once you do that you're ready to make screenshots.
+
+Happy screenshotting.
