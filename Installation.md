@@ -16,11 +16,11 @@ Ok, lets continue to the installation now.
 
 ***
 
-1. Clone the repo in a directory and configure your webserver.
+1. Clone the repo in a directory and configure your webserver. If you want to know which config to use for your webserver please look [here](https://github.com/siemen6/Screenshot-CMS/wiki/Configs).
 
 2. Run `composer install`
 
-3. Copy the .env.example file to .env with `cp .env.example .env`
+3. Copy and rename the .env.example file to .env with `cp .env.example .env`
 
 4. Run php artisan key:generate
 
