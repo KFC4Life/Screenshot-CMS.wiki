@@ -4,7 +4,7 @@ There are a few recommendations and requirements to use Screenshot CMS, you can 
 
 ### Requirements
 - SSH Access
-- Apache2/NGINX Webserver
+- A Webserver (I Recommend NGINX)
 - A MySQL database
 - Some disk space to store the screenshots
 - Composer
@@ -18,7 +18,7 @@ Ok, lets continue to the installation now.
 
 1. Clone the repo in a directory and configure your webserver. If you want to know which config to use for your webserver please look [here](https://github.com/siemen6/Screenshot-CMS/wiki/Configs).
 
-2. Run `composer install`
+2. Run `composer install --optimize-autoloader`
 
 3. Copy and rename the .env.example file to .env with `cp .env.example .env`
 
@@ -26,23 +26,15 @@ Ok, lets continue to the installation now.
 
 5. Edit .env, configure the database variables and set the application URL variable.
 
-6. After that run `php artisan migrate`
-
-7. Now run `php artisan setup:run`
-
-8. You're almost finished, you only have to configure ShareX, you can import the config here below:
-
+6. If you want to optimize your application please run the following commands:
 ```
-{
-  "Name": "Screenshot CMS",
-  "DestinationType": "ImageUploader",
-  "RequestURL": "https://i.example.com/screenshots/upload",
-  "FileFormName": "file",
-  "Arguments": {
-    "key": "88A4FVQG5UqzGwJyptEb",
-    "file": "%guid"
-  },
-  "URL": "$json:screenshot.url$"
-}
+php artisan config:cache
+php artisan route:cache
 ```
+Note: It's not necessary to run these commands, if you don't care about optimization skip this skep.
 
+7. After that run `php artisan migrate`
+
+8. Now run `php artisan setup:run`
+
+9. You're almost finished, you only have to configure ShareX. I've created an importable config file on the configs page. Import that one and edit the private key. Once you do that you're ready and able to make screenshots.
