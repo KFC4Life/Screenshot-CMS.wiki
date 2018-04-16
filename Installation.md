@@ -9,6 +9,18 @@ There are a few recommendations and requirements to use Screenshot CMS, you can 
 - Some disk space to store the screenshots
 - Composer
 - PHP 7.1
+- The following PHP extensions:
+```
+OpenSSL PHP Extension
+PDO PHP Extension
+Mbstring PHP Extension
+Tokenizer PHP Extension
+XML PHP Extension
+Ctype PHP Extension
+JSON PHP Extension
+```
+
+<br />
 
 We highly recommend it to run Screenshot CMS on a VPS with 512MB RAM or more with SSH Access.
 
