@@ -6,4 +6,4 @@
 
 <hr>
 
-We will add more endpoints soon.
+I will add more endpoints soon.
