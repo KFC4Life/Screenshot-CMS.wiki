@@ -23,3 +23,6 @@ This command will finish the installation.
 
 This command will truncate the settings and users table so you're able to run the installation command again. This command does NOT delete any screenshots.
 
+* `php artisan logbook:clear`
+
+Clears the logbook
